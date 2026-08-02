@@ -15,7 +15,7 @@ ls -a - list every item including hidden in current directory (compact)
 
 #### working repository/ setup/ monitoring
 git init to initialise on a local system
-git clone (link) to pull from the cloud (github)
+git clone 'link' to pull from the cloud (github)
 git status is a summary of what files have been changed and the status of current staging
 
 
@@ -73,8 +73,54 @@ changes made in the other branch stay in that branch even if you move back
 git merge '' merges '' branch into the current one
 use to update side branches and append additions to main
 
+### checkout
 
+checkout 'commit id from log' to move back to another commit
+checkout main to return to the most recent commit
 
+### diff
+
+git diff 'id1' 'id2' will show the differences in the commits from the perspective of id1
+
+### upload download
+
+push - sending local changes to the remote 
+git fetch - bringing remote to local without merging
+git pull - bringing remote to local and merging
+
+git push origin 'branch' will upload to remote, looking for the branch or creating a new one
+
+### restore
+
+git restore '' is used to revert changes to the last commit on local uncommited changes
+. and full directories are viable here
+
+git restore --staged ''
+
+### stash
+
+if working in a branch and have not commited changes yet, then switching to another branch will overwrite it.
+using git stash will temporarily save those allowing you to not commit them just yet 
+
+git stash pop will return the files saved 
+git stash apply is used to return and keep the file from the stash
+git stash list shows all remaining stash entries
+
+### revert
+
+git revert 'id' changes the current files to an older commit without deleting the commits inbetween
+it creates a new commit of a past one
+
+type :wq to write and quit
+
+reset will return back to an older commit and discard the ones inbetween
+
+### rebase
+
+bringing full commits from other branches can be done using rebase
+git rebase 'from this branch' whilst in the branch that the update should go to
+
+this is cleaner than a merge, not recommended on shared projects
 
 
 
