@@ -1,0 +1,84 @@
+# Learning Git
+
+### basic teminal
+cd - change directory
+mkdir - make directory (folder)
+touch - create
+cd ../ - go back one level in the directory, repeat for more levels
+open ./ start . - open the current directory in win explorer
+
+ls - list every shown item in current directory
+ls -la - list every item including hidden in current directory
+ls -a - list every item including hidden in current directory (compact)
+
+### git
+
+#### working repository/ setup/ monitoring
+git init to initialise on a local system
+git clone (link) to pull from the cloud (github)
+git status is a summary of what files have been changed and the status of current staging
+
+
+#### staging
+To put into the staging area is to add
+git must be notified of what changes are to be kept (staged)
+git add --all
+git add -A are the same and should be used for staging
+
+items that are pulled from github are 'tracked'
+new items made in the working directory are 'untracked'
+
+git reset undos the last staging change
+git add . can also be used but specifies the current directory and everything in it
+git add * only stages new or modified files and not deleted ones (all visible not deleted)
+
+
+#### commiting
+git commit -m "" adds a message to the commit
+git reset HEAD~ can reverse the last commit
+
+#### deleting
+if you want to delete a file and stage the changes then use
+git rm '' to delete and stage change through terminal
+
+a git reset only brings back the changes in stage not the actual files
+git reset --hard brings back both the stage changes and the deleted files
+to delete using git rm '' will require that '' is commited or truly unwanted
+
+--force completely delets the file
+--cached only removes it from staging (intact in working directory)
+
+git rm -r <folder> is recursive and deletes all in the folder, without will leave the contents
+
+#### logs 
+git log - for long form
+git log --oneline for compact
+
+## branches
+
+The main branch is for the main project
+Adding another branch allows for a safe and organized form of testing
+it is then merged to the main when the result is satisfactory
+
+git branch is used to find all the branches that are listed
+git branch '' adds '' as another branch (inherits the main branch)
+it has the same content
+* indicates the current branch
+
+git checkout '' moves to that branch
+changes made in the other branch stay in that branch even if you move back
+
+### merge
+
+git merge '' merges '' branch into the current one
+use to update side branches and append additions to main
+
+
+
+
+
+
+
+
+
+
