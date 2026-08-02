@@ -21,7 +21,7 @@ SSH keys - per device that tells the repository on cloud that you own it, useful
 git init 
 git add .
 git commit -m "message"
-git remote add origin __
+git remote -u add origin __
 
 ```
 
