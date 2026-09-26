@@ -1,14 +1,3 @@
-#### Reminder
-
-*Reset deadlines* in the *Grades* page if 2 or more deadlines have been crossed without completion.
-
-Consider completing the advanced version of the course after
-
-[cheatsheet for markdown](https://www.markdownguide.org/cheat-sheet/)
-
-[google glossary](https://docs.google.com/document/d/18qF-urki2V2DESfyg0LpnUG5JADUGg2s_kp_qjAUZMU/template/preview)
-
-
 # Module 2
 
 ## The life cycle of data
@@ -19,7 +8,7 @@ A business will find what data is needed, who will be responsible for it, and th
 
 ### Capture
 
-Data is collected from a variety of different sources, externally or from a database elsewhere 
+Data is collected from a variety of different sources, externally or from a database elsewhere
 
 ### Manage
 
@@ -46,5 +35,3 @@ Spreadsheets via gsheets or excel
 Visualisation via tableau or looker
 Query Lang for db via MySQL, MS SQL server
 Python or R
-
-
