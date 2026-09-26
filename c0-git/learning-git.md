@@ -1,6 +1,6 @@
 # Learning Git
 
-# Pre-info Learning Github
+## Pre-info Learning Github
 
 Git is useful for version control through cloud storage, it allows for past versions of code to be rolled back.
 
@@ -18,7 +18,7 @@ Pull request - from another user who is wanting to push their modified version f
 SSH keys - per device that tells the repository on cloud that you own it, useful for access permissions
 
 ```bash
-git init 
+git init
 git add .
 git commit -m "message"
 git remote -u add origin __
@@ -26,6 +26,7 @@ git remote -u add origin __
 ```
 
 ### basic teminal
+
 cd - change directory
 mkdir - make directory (folder)
 touch - create
@@ -39,12 +40,13 @@ ls -a - list every item including hidden in current directory (compact)
 ### git
 
 #### working repository/ setup/ monitoring
+
 git init to initialise on a local system
 git clone 'link' to pull from the cloud (github)
 git status is a summary of what files have been changed and the status of current staging
 
-
 #### staging
+
 To put into the staging area is to add
 git must be notified of what changes are to be kept (staged)
 git add --all
@@ -55,14 +57,15 @@ new items made in the working directory are 'untracked'
 
 git reset undos the last staging change
 git add . can also be used but specifies the current directory and everything in it
-git add * only stages new or modified files and not deleted ones (all visible not deleted)
-
+git add \* only stages new or modified files and not deleted ones (all visible not deleted)
 
 #### commiting
+
 git commit -m "" adds a message to the commit
 git reset HEAD~ can reverse the last commit
 
 #### deleting
+
 if you want to delete a file and stage the changes then use
 git rm '' to delete and stage change through terminal
 
@@ -75,7 +78,8 @@ to delete using git rm '' will require that '' is commited or truly unwanted
 
 git rm -r <folder> is recursive and deletes all in the folder, without will leave the contents
 
-#### logs 
+#### logs
+
 git log - for long form
 git log --oneline for compact
 
@@ -88,7 +92,8 @@ it is then merged to the main when the result is satisfactory
 git branch is used to find all the branches that are listed
 git branch '' adds '' as another branch (inherits the main branch)
 it has the same content
-* indicates the current branch
+
+- indicates the current branch
 
 git checkout '' moves to that branch
 changes made in the other branch stay in that branch even if you move back
@@ -109,7 +114,7 @@ git diff 'id1' 'id2' will show the differences in the commits from the perspecti
 
 ### upload download
 
-push - sending local changes to the remote 
+push - sending local changes to the remote
 git fetch - bringing remote to local without merging
 git pull - bringing remote to local and merging
 
@@ -125,9 +130,9 @@ git restore --staged ''
 ### stash
 
 if working in a branch and have not commited changes yet, then switching to another branch will overwrite it.
-using git stash will temporarily save those allowing you to not commit them just yet 
+using git stash will temporarily save those allowing you to not commit them just yet
 
-git stash pop will return the files saved 
+git stash pop will return the files saved
 git stash apply is used to return and keep the file from the stash
 git stash list shows all remaining stash entries
 
@@ -146,10 +151,3 @@ bringing full commits from other branches can be done using rebase
 git rebase 'from this branch' whilst in the branch that the update should go to
 
 this is cleaner than a merge, not recommended on shared projects
-
-
-
-
-
-
-
