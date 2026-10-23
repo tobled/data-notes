@@ -14,4 +14,6 @@ A little bit on using git and github but mainly learning data
 
 [Markdown](https://www.markdownguide.org/cheat-sheet/)
 
+[SQL](https://www.sqltutorial.org/sql-cheat-sheet/)
+
 [DATA terms glossary](https://docs.google.com/document/d/18qF-urki2V2DESfyg0LpnUG5JADUGg2s_kp_qjAUZMU/template/preview)
