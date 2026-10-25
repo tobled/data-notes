@@ -76,7 +76,7 @@ to delete using git rm '' will require that '' is commited or truly unwanted
 --force completely delets the file
 --cached only removes it from staging (intact in working directory)
 
-git rm -r <folder> is recursive and deletes all in the folder, without will leave the contents
+git rm -r 'folder' is recursive and deletes all in the folder, without will leave the contents
 
 #### logs
 
